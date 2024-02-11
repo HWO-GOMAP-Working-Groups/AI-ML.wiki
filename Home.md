@@ -16,4 +16,4 @@ Steering Committee:
 * TBD
 
 ## Sub-Groups
-The AI/ML working group has no SGs at this time.
+The AI/ML WG has no SGs at this time.
