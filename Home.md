@@ -12,3 +12,6 @@ Co-Chairs:
 
 Steering Committee:
 * TBD
+
+## Sub-Groups
+The AI/ML working group has no sub-groups
