@@ -2,4 +2,4 @@ This is a pre-pended running record of meeting agendas and notes for the AI/ML w
 
 ## Feb. 2024
 
-Testing @<HWO-GOMAP-Working-Groups/AI-ML>
+TBD
