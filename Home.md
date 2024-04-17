@@ -13,7 +13,21 @@ Co-Chairs:
 * Bruce Dean, NASA GSFC
 
 Steering Committee:
-* TBD
+* Giuseppe Cataldo, NASA GSFC
+* Mario Damiano, JPL
+* Victoria Da Poian, NASA GSFC
+* Shivani Desai, Northrop Grumman
+* Eric Dixon, Lockheed Martin
+* Cecilia Garraffo, CfA/Harvard
+* Ehsan (Sam) Gharib-Nezhad, NASA ARC
+* Rafael Martínez-Galarza, CfA/Harvard
+* Kedar Naik, BAE Systems
+* Umaa Rebbapragada, JPL
+* Megan Shabram, Giant Magellan Telescope Observatory
+* Mainak Singha, NASA GSFC / CUA
+* Hari Subedi, NASA GSFC
+* Virisha Timmaraju, JPL
+* Hamed Valizadegan, NASA ARC / USRA
 
 ## Sub-Groups
 The AI/ML WG has no SGs at this time.
