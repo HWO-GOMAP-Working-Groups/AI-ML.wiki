@@ -1,5 +1,151 @@
 This is a pre-pended running record of meeting agendas and notes for the AI/ML working group.
 
-## Feb. 2024
 
-TBD
+# 30 April 2024, Steering Committee Meeting #4
+
+### Summary
+
+This meeting focused on:
+* Task Group initial progress updates
+* Engagement brainstorming
+* Breakout session planning for the upcoming HWO June F2F meeting
+
+### Updates on Task Groups 
+
+* Data Processing & Analysis - Sam
+  * Created Slack channel (#jwg_ai_ml_data_processing_analysis)
+  * Posted when2meet for first meeting, time TBD
+  * Created Google Form to get info about expertise/availability/interests
+  * 6 people (3 outside SC) reached out to join
+
+* Generative AI - Megan S.
+  * Created Slack channel (#jwg_ai_ml_generative_ai)
+  * Kick-off meeting 5/9 at 12pm ET
+  * 9 people (5 outside SC) reached out to join
+  * Goal is to create draft product for June F2F and create together with group
+  * Question/Asking exercise planned, will report back on how that goes. Bringing in how it can positively impact society.
+
+* Mission Operations - Victoria
+  * Created Slack channel (#jwg_ai_ml_mission_operations)
+  * First intro meeting on Friday 5/10 at 12pm ET ([Notes](https://docs.google.com/document/d/1zjLp6DkIF7oUGP2FqkUTH4D_WhIGiFZjXJKm-DGCrHU/edit)) to see background and interests 
+  * 11 people (5-6 outside SC) reached out to join
+
+* Mission Design - Giuseppe
+uncertainty quantification for design task group. 
+  * 6 people (3 outside of SC) reached out to join
+  * Kick-off / brainstorming meeting Monday 5/66 12pm ET. 
+  * Plan to discuss state of the art for mission design, what worked well in the past (e.g., JWST) and apply lessons learned to HWO. Also think about June F2F.
+
+
+### Encouraging Engagement
+
+* Engagement with high school / undergrad. 
+* Work with Comms WG and IDEA/Mentorship WG (see [Contacts Sheet](https://docs.google.com/spreadsheets/d/12P2vNPxAHXZICWZD-CFK3WgmMcyP6LXmnieUgI4nCn0/edit#gid=1122905883) for emails of Co-Chairs)
+* HWO has 4 summer interns for Open Science starting June 3, reach out to Megan A. to be put in touch.
+
+
+### June F2F Planning
+
+* Note: there are only two 1.5-hour long breakout sessions that are open topics and parallel sessions during these times are likely; could coordinate with similar breakouts or have our own.
+
+* Idea: AI/ML "Town Hall"
+  * Invite START/TAG to tell us about their bottlenecks and gaps (computation & speed are usual things) 
+  * Then we can tell them if AI/ML can help and de-mystify the black box perception
+  * Use sticky notes to to brainstorm (perhaps even ahead of time?)
+  * Option: end town hall idea with report out of task groups that are ready 
+
+
+# 17 April 2024, Steering Committee Meeting #3
+
+### Summary
+
+This meeting focused on:
+* Gther feedback for improvement on full WG meetings
+* Setting WG & Task Group logistics & dynamics
+* Planing for WG deliverables
+
+### Full WG Meeting
+
+* Feedback on Last Week’s Kick-Off Meeting
+  * Plugging in with other WGs
+  * Invite other SC members on WGs to our SC/full WG meetings
+  * Feel free to reach out to people in survey response to recruit for Task Groups
+
+* Next Full WG Meeting
+  * Frequency ~1 month -- good to show progress and get feedback on this cadence
+  * Content: Talks on Task Group updates; make sure they have enough time for substantial updates
+  * Content: HWO broader context/updates like in kick-off; keep in mind general audience 
+
+### Task Groups - Updates & Planning
+
+* Mission Design - Guiseppe: 3-4 people reached out, Megan A. to send DISRA contacts
+* Scientific AI/ML applications - Mainak: could be ready to present at AAS in January
+* Generative AI - Megan S.: focusing on enabling rather than replacing
+* EPRV use case demo - Virisha: could have demo by AAS in January, Megan A. to put put in touch with Target Stars SG 
+
+### Task Group Logistics & Dynamics
+
+* Guidelines for managing groups & meetings
+  * SC members can take lead on task groups and recruit, set up meetings, etc.
+  * Just let SC know in SC Slack channel
+
+* Methods of communication among Task Groups & other WGs
+  * Let people know on SC Slack when setting up groups / other channels for specific task groups
+  * Set up separate channels for Task Groups for focused discussions
+
+* Metrics to evaluate progress (didn't discuss)
+
+* Megan S. Sankey Diagram
+  * Can use for structuring white paper / demo topics to consider overlap between different areas
+  * Wait until topics solidify and use for communicating at June F2F; could also tie to WG/SG topics
+
+### Near-term Planning
+
+* Deliverables for June F2F
+  * Potentially breakout session with demos & white papers in more detail to engage with people at meeting
+  * Slides for demos / white papers?
+  * Pre-identify direct ties to WG/SG specific topic (Megan A. to suggest WG/SGs for each demo/WP)
+
+* Action plan to June F2F
+  * Use remaining 3 SC meetings to prepare deliverables for F2F; full SC at start/end?
+  * Target identify WG/SC members to breakouts
+  * Start making list of applications (wish list) to narrow down to things we will actually develop and present
+
+# 3 April 2024, Steering Committee Meeting #2
+
+### Summary
+
+This meeting focused on:
+* Discussions on potential white papers & use cases
+* General considerations for managing such large teams
+* Preparations for future meetings
+
+### SC ideas for white papers & use case demos
+
+* Generative AI
+* EPRV Stellar Variability Characterization
+* Open Source Guidelines
+* Wavefront Sensing & Primary Mirror Stability
+* Mission Architecture & Concept Design
+* Limitations in Computational Resources
+* Interpreting Spectra
+* Archival Data AI-Ready
+* SCDD Generation & Exploration
+
+### Managing Large Groups
+* Provide guidelines/tips for SC members as they try to leverage WG of such a large size
+* HWO leadership can provide support, please reach out
+
+### Prep for full WG meeting
+* Start with Co-Chair & SC intros
+* Megan A. to provide HWO/WG overview - where we fit in
+* SC members to present detailed slide on WG objective in WG Summary presentation from March F2F
+
+# 20 March 2024, Steering Committee Meeting #1
+
+### Summary
+
+This meeting included:
+* Introductions of SC members: areas of interest, background, etc.
+* Deciding on standing meeting time: bi-weekly, Wed. 3-4pm ET
+* Agree to work on Google Doc with initial ideas before next meeting
