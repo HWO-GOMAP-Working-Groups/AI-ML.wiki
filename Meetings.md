@@ -1,6 +1,33 @@
 This is a pre-pended running record of meeting agendas and notes for the AI/ML working group.
 
 
+# 15 May 2024, Steering Committee Meeting #5
+
+### Summary
+
+This meeting focused on:
+* Task Group progress updates
+* Other general AI updates for WG
+
+### Updates on Task Groups 
+
+* Generative AI - Megan S.
+  * Reported on generative AI and how this might transform science and technology in a kind of team-building and brainstorming context. 
+  * Discussed a range of different applications for generative AI
+  * Are there restrictions on NASA use cases?
+
+### June F2F Prep 
+
+* Discussed applications of AI to problems arising in other Working Groups
+* Get other Working Group Leads to attend one of our meetings to discuss their own applications?
+* Could the Working Group Leads come prepared to discuss their own potential AI applications?
+
+### NASA Artificial Intelligence Town Hall
+* Wednesday, May 22 - [Recording](https://www.youtube.com/watch?v=n3LH7Hd0L5s)
+* Learn more about NASA’s use of artificial intelligence (AI) and the future of AI across the agency.
+
+
+
 # 30 April 2024, Steering Committee Meeting #4
 
 ### Summary
