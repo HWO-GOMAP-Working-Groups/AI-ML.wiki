@@ -1,5 +1,25 @@
 This is a pre-pended running record of meeting agendas and notes for the AI/ML working group.
 
+# 20 June 2024, Full WG Meeting #2
+
+### Summary
+
+This meeting focused on:
+* HWO General Updates
+* AI/ML WG Updates on each Task Group
+* How to Get Involved & Milestones
+
+### HWO General Updates
+* Recent F2F Meetings
+* Reminders of WG Structure & Milestones
+
+### AI/ML WG Updates
+* Reminder of Purpose, Scope, Leadership, Timeline
+* Detailed Task Group Updates
+
+### How to Get Involved
+* Reminder of Slack channels
+* Use Case & White Papers
 
 # 15 May 2024, Steering Committee Meeting #5
 
