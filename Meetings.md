@@ -1,5 +1,68 @@
 This is a pre-pended running record of meeting agendas and notes for the AI/ML working group.
 
+# 24 July 2024, Steering Committee Meeting #9
+
+### Summary
+
+This meeting focused on:
+* Submitting AGU abstracts
+* White paper updates
+* Future SC meetings
+* Presenting at full HWO WG bi-weekly 
+
+### Submitting AGU abstracts
+* 3 possible sessions
+* 1 on HWO and 2 on AI/ML (1 on open science, 1 on planetary science specifically)
+
+### White paper updates
+* Updates provided from Integrated Modeling Task Group, Data Processing & Analysis Task Group, and GenAI Task Group
+* Overall good progress, have outlines and starting to fill in content
+
+### Future SC meetings
+* Plan to transition to technical talks rather than high-level strategy now that we are more set on that
+* A few volunteers, will discuss more on Slack/email
+
+### Presenting at full HWO WG bi-weekly
+* Megan A. to send out poll with next few meeting times
+
+
+# 8 July 2024, Steering Committee Meeting #8
+
+### Summary
+
+This meeting focused on:
+* Discussed white paper progress
+* General discussion on Gnerative AI
+* Possibly presenting to full HWO WG meeting ahead of October F2F
+
+
+# 26 June 2024, Steering Committee Meeting #7
+
+### Summary
+
+This meeting focused on:
+* Inventory of Task Group outputs
+* Organization of White Papers
+* Action plan to Oct F2F + AAS
+
+### Inventory of Task Group outputs
+* Each Task Group planning on 1 white paper
+* Not all Task Groups have use case demos, which is OK
+* Need mapping of AI/ML across WG/SG with gap identification; Megan S. diagram
+* Potential gap: lab astro?
+
+### Organization of White Papers
+* Will also make overview white paper to connect individual Task Group white papers
+* Common elements: statement of Task Group purpose/scope, current state of the art, use cases where AI/ML can be applied, identification of current AI/ML tools and their limitations, descriptions of any use case demos that we developed
+* Description of expected level of impact (revolutionary vs. helpful) and type of tool (enabling/supportive vs direct application to science or technology development)
+
+### Action plan to Oct F2F + AAS
+* July/August: outline/drafts of white papers to WGs?
+* Oct F2F: draft of over-arching white papers, outlines (or drafts) of Task Group white papers, status reports on demos
+* AAs: delivery of white papers (even if just drafts for community input), delivery of demos
+
+
+
 # 20 June 2024, Full WG Meeting #2
 
 ### Summary
