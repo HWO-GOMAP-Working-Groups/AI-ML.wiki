@@ -1,5 +1,9 @@
 This is a pre-pended running record of meeting agendas and notes for the AI/ML working group.
 
+# 24 July 2024, Steering Committee Meeting #10
+In lieu of this meeting, we attended the [AI-Astrobiology Seminar](https://www.nasa.gov/ai-astrobiology-seminars/) occurring at the same time
+
+
 # 24 July 2024, Steering Committee Meeting #9
 
 ### Summary
