@@ -1,6 +1,30 @@
 This is a pre-pended running record of meeting agendas and notes for the AI/ML working group.
 
-# 24 July 2024, Steering Committee Meeting #10
+# 4 Sep 2024, Steering Committee Meeting #12
+
+### Summary
+
+This meeting focused on:
+* Updates on white papers & use case demo 
+* Planning for HWO Oct. F2F 
+
+### White paper & use case demo updates
+* Data Analysis & GenAI Task Group leads provided progress updates
+* Targeting end of Sept. for draft inputs into white papers
+* New use case demo suggested by NG industry SC member
+
+### Planning for HWO Oct. F2F
+* Suggested at the HWO Working Group Chairs meeting that the F2F have an AI/ML splinter session
+* To prepare for F2F, present at upcoming HWO Working Group Chairs meeting (targeting Oct. 2)
+* Include background/justification on why AI/ML tools are being used instead of traditional methods
+
+
+# 21 Aug 2024, Steering Committee Meeting #11
+
+This meeting consisted of 2 technical presentations from SC members on their work.
+
+
+# 7 Aug 2024, Steering Committee Meeting #10
 In lieu of this meeting, we attended the [AI-Astrobiology Seminar](https://www.nasa.gov/ai-astrobiology-seminars/) occurring at the same time
 
 
